@@ -1,0 +1,195 @@
+{
+    "psychologist": {
+        "description": "Assesses, diagnoses, and treats mental, emotional, and behavioral disorders using evidence-based therapies and psychological testing.",
+        "education": ["Bachelor’s in Psychology (BA/BSc)", "Master’s in Clinical/Counseling Psychology", "MPhil or PhD in Psychology (for clinical practice)"],
+        "skills": ["Psychological Assessment", "Counseling Techniques (CBT/REBT)", "Active Listening", "Research & Data Analysis", "Ethical Practice"],
+        "certifications": ["RCI License (India)", "Licensed Clinical Psychologist", "State/National Registration"],
+        "job_roles": ["Clinical Psychologist", "Counseling Psychologist", "School Psychologist", "Industrial-Organizational Psychologist"],
+        "salary_range": "₹3,00,000–₹12,00,000 per year"
+    },
+    "nutritionist": {
+        "description": "Designs personalized diet plans to improve health, manage diseases, and enhance athletic performance based on nutritional science.",
+        "education": ["Bachelor’s in Nutrition & Dietetics", "Master’s in Food Science/Nutrition (optional)", "Internship in Clinical Dietetics"],
+        "skills": ["Meal Planning", "Nutritional Assessment", "Biochemistry Knowledge", "Client Counseling", "Lifestyle Coaching"],
+        "certifications": ["Registered Dietitian (RD)", "Certified Nutrition Specialist (CNS)"],
+        "job_roles": ["Clinical Dietitian", "Sports Nutritionist", "Public Health Nutritionist", "Wellness Consultant"],
+        "salary_range": "₹2,50,000–₹8,00,000 per year"
+    },
+    "veterinarian": {
+        "description": "Provides medical and surgical care to animals, conducts diagnostics, and advises on preventive healthcare and animal welfare.",
+        "education": ["Bachelor of Veterinary Science (BVSc & AH)", "Doctor of Veterinary Medicine (DVM, abroad)", "Postgraduate Specialization (optional)"],
+        "skills": ["Animal Diagnosis", "Surgical Skills", "Pharmacology Knowledge", "Compassion & Animal Handling", "Emergency Care"],
+        "certifications": ["Veterinary Council Registration", "State Veterinary License"],
+        "job_roles": ["Veterinary Doctor", "Veterinary Surgeon", "Livestock Consultant", "Pet Clinic Owner"],
+        "salary_range": "₹4,00,000–₹15,00,000 per year"
+    },
+    "kindergarten teacher": {
+        "description": "Educates and nurtures children aged 3–6 years, focusing on foundational literacy, numeracy, creativity, and social development.",
+        "education": ["Bachelor’s in Early Childhood Education", "Diploma in Montessori/NTT", "B.Ed (optional but preferred)"],
+        "skills": ["Classroom Management", "Creativity in Teaching", "Child Psychology Understanding", "Patience & Communication"],
+        "certifications": ["Teaching License", "Montessori Certification"],
+        "job_roles": ["Kindergarten Teacher", "Preschool Coordinator", "Early Childhood Educator"],
+        "salary_range": "₹1,80,000–₹5,00,000 per year"
+    },
+    "social worker": {
+        "description": "Works with individuals, families, and communities to address social challenges such as poverty, abuse, addiction, and mental health issues.",
+        "education": ["Bachelor of Social Work (BSW)", "Master of Social Work (MSW)", "Specialization in Medical/Community Development (optional)"],
+        "skills": ["Case Management", "Empathy & Advocacy", "Community Outreach", "Crisis Intervention", "Documentation"],
+        "certifications": ["Licensed Clinical Social Worker (LCSW)", "NGO/State Registration"],
+        "job_roles": ["Medical Social Worker", "Child Welfare Officer", "Community Development Officer"],
+        "salary_range": "₹2,50,000–₹7,00,000 per year"
+    },
+    "pharmacist": {
+        "description": "Dispenses prescription medications, ensures safe drug usage, and provides patient counseling on dosage, interactions, and side effects.",
+        "education": ["Diploma in Pharmacy (DPharm)", "Bachelor of Pharmacy (BPharm)", "Doctor of Pharmacy (PharmD)"],
+        "skills": ["Pharmacology Expertise", "Accuracy & Attention to Detail", "Patient Counseling", "Inventory Management"],
+        "certifications": ["State Pharmacy Council Registration", "Pharmacy License"],
+        "job_roles": ["Retail Pharmacist", "Hospital Pharmacist", "Clinical Pharmacist", "Drug Inspector"],
+        "salary_range": "₹3,00,000–₹10,00,000 per year"
+    },
+    "accountant": {
+        "description": "Maintains financial records, prepares tax returns, audits accounts, and ensures compliance with financial regulations.",
+        "education": ["Bachelor’s in Commerce/Accounting", "Chartered Accountant (CA) / CPA", "MBA in Finance (optional)"],
+        "skills": ["Financial Reporting", "Taxation Knowledge", "Data Analysis", "Attention to Detail", "Tally/ERP Proficiency"],
+        "certifications": ["Chartered Accountant (CA)", "Certified Public Accountant (CPA)"],
+        "job_roles": ["Tax Consultant", "Auditor", "Financial Analyst", "Accounts Manager"],
+        "salary_range": "₹3,00,000–₹20,00,000 per year"
+    },
+    "graphic designer": {
+        "description": "Creates visual content for branding, advertising, digital media, and user interfaces using design principles and creative tools.",
+        "education": ["Bachelor’s in Graphic Design/Visual Communication", "Diploma in Multimedia", "Certification in UI/UX Design"],
+        "skills": ["Adobe Creative Suite", "Typography", "Brand Identity Design", "UI/UX Prototyping", "Creative Thinking"],
+        "certifications": ["Adobe Certified Professional", "UI/UX Certification"],
+        "job_roles": ["Graphic Designer", "UI/UX Designer", "Brand Designer", "Motion Graphics Artist"],
+        "salary_range": "₹2,50,000–₹12,00,000 per year"
+    },
+    "marketing specialist": {
+        "description": "Plans and executes marketing campaigns, analyzes consumer behavior, and manages digital and traditional promotion strategies.",
+        "education": ["Bachelor’s in Marketing/Business Administration", "MBA in Marketing (optional)", "Certification in Digital Marketing"],
+        "skills": ["SEO & SEM", "Content Strategy", "Market Research", "Data Analytics", "Social Media Management"],
+        "certifications": ["Google Digital Marketing Certification", "HubSpot Certification"],
+        "job_roles": ["Digital Marketing Executive", "Brand Manager", "Marketing Analyst"],
+        "salary_range": "₹3,00,000–₹18,00,000 per year"
+    },
+    "lawyer": {
+        "description": "Advises clients on legal rights and obligations, drafts legal documents, and represents individuals or organizations in courts.",
+        "education": ["Bachelor of Laws (LLB)", "Integrated BA LLB/BBA LLB", "Master of Laws (LLM, optional)"],
+        "skills": ["Legal Drafting", "Argumentation & Advocacy", "Critical Thinking", "Negotiation Skills", "Research"],
+        "certifications": ["Bar Council Enrollment", "All India Bar Examination (AIBE)"],
+        "job_roles": ["Corporate Lawyer", "Criminal Lawyer", "Legal Advisor", "Litigation Associate"],
+        "salary_range": "₹4,00,000–₹25,00,000 per year"
+    },
+    "surgeon": {
+        "description": "Performs complex surgical procedures to treat injuries, diseases, and deformities, often specializing in specific medical fields.",
+        "education": ["MBBS", "MS/MD in General Surgery", "Super-specialization (MCh/DNB)"],
+        "skills": ["Surgical Precision", "Anatomical Expertise", "Critical Decision Making", "Team Coordination", "Stress Management"],
+        "certifications": ["Medical Council Registration", "Board Certification in Surgery"],
+        "job_roles": ["General Surgeon", "Neurosurgeon", "Cardiothoracic Surgeon", "Orthopedic Surgeon"],
+        "salary_range": "₹12,00,000–₹60,00,000 per year"
+    },
+    "aviation": {
+        "description": "Operates aircraft safely for commercial, cargo, or private transport, ensuring compliance with aviation regulations and safety standards.",
+        "education": ["Commercial Pilot Training", "DGCA Ground Classes", "Bachelor’s in Aviation (optional)"],
+        "skills": ["Aircraft Navigation", "Situational Awareness", "Decision Making Under Pressure", "Communication"],
+        "certifications": ["Commercial Pilot License (CPL)", "DGCA Certification"],
+        "job_roles": ["Commercial Pilot", "First Officer", "Flight Instructor"],
+        "salary_range": "₹10,00,000–₹50,00,000 per year"
+    },
+    "tourism": {
+        "description": "Plans and manages travel services, hospitality operations, and tourism experiences for individuals and groups.",
+        "education": ["Bachelor’s in Tourism & Hospitality Management", "Diploma in Travel & Tourism"],
+        "skills": ["Customer Service", "Event & Itinerary Planning", "Sales & Marketing", "Communication Skills"],
+        "certifications": ["Certified Travel Associate (CTA)", "IATA Certification"],
+        "job_roles": ["Travel Consultant", "Tour Manager", "Hospitality Executive"],
+        "salary_range": "₹2,00,000–₹8,00,000 per year"
+    },
+
+    "philosophy": {
+        "description": "Studies fundamental questions about existence, ethics, knowledge, logic, and human values, often contributing to academia, research, and critical analysis roles.",
+        "education": ["Bachelor’s in Philosophy", "Master’s in Philosophy (MA)", "PhD in Philosophy (for academia/research)"],
+        "skills": ["Critical Thinking", "Logical Reasoning", "Ethical Analysis", "Research & Writing", "Argumentation"],
+        "certifications": ["UGC-NET (for Lectureship in India)", "PhD Qualification"],
+        "job_roles": ["Philosophy Professor", "Ethics Consultant", "Research Scholar", "Policy Analyst"],
+        "salary_range": "₹3,00,000–₹12,00,000 per year"
+    },
+    "artist": {
+        "description": "Creates visual, performing, or digital art for cultural, commercial, or entertainment purposes.",
+        "education": ["Bachelor of Fine Arts (BFA)", "Master of Fine Arts (MFA)", "Diploma in Visual/Performing Arts"],
+        "skills": ["Creativity", "Artistic Techniques", "Visual Storytelling", "Portfolio Development", "Digital Tools"],
+        "certifications": ["Fine Arts Certification", "Specialized Art Workshops"],
+        "job_roles": ["Visual Artist", "Illustrator", "Art Director", "Freelance Artist"],
+        "salary_range": "₹2,00,000–₹15,00,000 per year"
+    },
+    "surveyor": {
+        "description": "Measures and maps land boundaries, construction sites, and infrastructure projects using specialized equipment and geospatial technology.",
+        "education": ["Diploma/Bachelor’s in Civil Engineering", "Bachelor’s in Surveying/Geomatics"],
+        "skills": ["Land Measurement", "GIS & GPS Handling", "AutoCAD", "Data Analysis", "Attention to Detail"],
+        "certifications": ["Licensed Surveyor Certification", "Government Survey License"],
+        "job_roles": ["Land Surveyor", "Quantity Surveyor", "GIS Surveyor"],
+        "salary_range": "₹3,00,000–₹10,00,000 per year"
+    },
+    "financial analyst": {
+        "description": "Analyzes financial data, market trends, and investment opportunities to guide business and investment decisions.",
+        "education": ["Bachelor’s in Finance/Economics/Commerce", "MBA in Finance (optional)", "CFA (preferred)"],
+        "skills": ["Financial Modeling", "Data Analysis", "Risk Assessment", "Excel & Financial Software", "Analytical Thinking"],
+        "certifications": ["Chartered Financial Analyst (CFA)", "FRM Certification"],
+        "job_roles": ["Investment Analyst", "Equity Research Analyst", "Risk Analyst"],
+        "salary_range": "₹4,00,000–₹20,00,000 per year"
+    },
+    "it": {
+        "description": "Designs, develops, manages, and maintains software systems, networks, and technological infrastructure.",
+        "education": ["Bachelor’s in Computer Science/IT", "B.Tech/B.E. in IT", "Master’s in Computer Applications (MCA)"],
+        "skills": ["Programming (Python/Java/C++)", "Database Management", "Cloud Computing", "Cybersecurity Basics", "Problem Solving"],
+        "certifications": ["AWS Certification", "Microsoft Certified Professional", "Cisco (CCNA)"],
+        "job_roles": ["Software Developer", "System Administrator", "Cybersecurity Analyst", "Cloud Engineer"],
+        "salary_range": "₹3,50,000–₹25,00,000 per year"
+    },
+    "management consultant": {
+        "description": "Advises organizations on improving performance, solving business problems, and implementing strategic changes.",
+        "education": ["Bachelor’s in Business/Engineering/Economics", "MBA (preferred)"],
+        "skills": ["Strategic Thinking", "Business Analysis", "Problem Solving", "Communication & Presentation", "Data Interpretation"],
+        "certifications": ["PMP Certification", "Six Sigma Certification"],
+        "job_roles": ["Strategy Consultant", "Business Consultant", "Operations Consultant"],
+        "salary_range": "₹6,00,000–₹30,00,000 per year"
+    },
+    "writer": {
+        "description": "Creates written content for books, media, advertising, digital platforms, and academic publications.",
+        "education": ["Bachelor’s in English/Journalism/Mass Communication", "Creative Writing Courses"],
+        "skills": ["Creative Writing", "Editing & Proofreading", "Storytelling", "Research", "SEO Writing"],
+        "certifications": ["Content Writing Certification", "Journalism Certification"],
+        "job_roles": ["Content Writer", "Author", "Copywriter", "Technical Writer"],
+        "salary_range": "₹2,00,000–₹12,00,000 per year"
+    },
+    "event manager": {
+        "description": "Plans, coordinates, and executes events such as weddings, corporate meetings, concerts, and exhibitions.",
+        "education": ["Bachelor’s in Event Management", "Diploma in Hospitality/Event Planning"],
+        "skills": ["Project Management", "Vendor Coordination", "Budgeting", "Marketing & Promotion", "Communication"],
+        "certifications": ["Certified Event Planner (CEP)", "PMP (optional)"],
+        "job_roles": ["Event Planner", "Wedding Planner", "Corporate Event Manager"],
+        "salary_range": "₹2,50,000–₹15,00,000 per year"
+    },
+    "teacher": {
+        "description": "Educates students in schools or colleges by delivering subject knowledge and supporting academic development.",
+        "education": ["Bachelor’s Degree in Subject Area", "B.Ed", "Master’s Degree (for higher education)"],
+        "skills": ["Subject Expertise", "Classroom Management", "Lesson Planning", "Communication", "Student Assessment"],
+        "certifications": ["Teaching Eligibility Test (TET)", "UGC-NET (for college lecturer)"],
+        "job_roles": ["School Teacher", "Lecturer", "Tutor"],
+        "salary_range": "₹2,50,000–₹10,00,000 per year"
+    },
+    "nursing": {
+        "description": "Provides patient care, assists doctors, administers medication, and supports recovery in hospitals and clinics.",
+        "education": ["Diploma in Nursing (GNM)", "Bachelor of Science in Nursing (BSc Nursing)", "MSc Nursing (optional)"],
+        "skills": ["Patient Care", "Medical Knowledge", "Emergency Response", "Compassion", "Teamwork"],
+        "certifications": ["Registered Nurse (RN) License", "State Nursing Council Registration"],
+        "job_roles": ["Staff Nurse", "ICU Nurse", "Nurse Educator"],
+        "salary_range": "₹2,50,000–₹12,00,000 per year"
+    },
+    "yoga": {
+        "description": "Guides individuals in yoga practices to improve physical health, mental well-being, and overall lifestyle balance.",
+        "education": ["Certification in Yoga Training (200/500 Hours)", "Bachelor’s in Yoga Science (optional)"],
+        "skills": ["Yoga Techniques", "Anatomy Basics", "Meditation Guidance", "Communication", "Flexibility & Demonstration"],
+        "certifications": ["Yoga Alliance Certification", "Government Yoga Instructor Certification (AYUSH)"],
+        "job_roles": ["Yoga Instructor", "Wellness Coach", "Corporate Yoga Trainer"],
+        "salary_range": "₹1,80,000–₹10,00,000 per year"
+    }
+}

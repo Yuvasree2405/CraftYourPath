@@ -1,0 +1,102 @@
+[
+  {
+    "question": "If in a certain code language ‘NAME’ is written as ‘MZLD’, then how will ‘PEON’ be coded in that language?",
+    "options": [
+      { "key": "A", "value": "ODNM" },
+      { "key": "B", "value": "ODMN" },
+      { "key": "C", "value": "ONDM" },
+      { "key": "D", "value": "OMND" }
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "If P = 16 and TAP = 37, then CUP = ?",
+    "options": [
+      { "key": "A", "value": "40" },
+      { "key": "B", "value": "38" },
+      { "key": "C", "value": "36" },
+      { "key": "D", "value": "39" }
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "If first half of English alphabet is written in reverse order, then which letter will be 15th from the right?",
+    "options": [
+      { "key": "A", "value": "A" },
+      { "key": "B", "value": "B" },
+      { "key": "C", "value": "C" },
+      { "key": "D", "value": "D" }
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "What degree of angle is made by the hands of clock at 9:30?",
+    "options": [
+      { "key": "A", "value": "75°" },
+      { "key": "B", "value": "90°" },
+      { "key": "C", "value": "105°" },
+      { "key": "D", "value": "120°" }
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "If a man is 20 years older than his son, what will be his age after 5 years if his child celebrates his 10th birthday today?",
+    "options": [
+      { "key": "A", "value": "30 years" },
+      { "key": "B", "value": "35 years" },
+      { "key": "C", "value": "40 years" },
+      { "key": "D", "value": "45 years" }
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "12, 12, 24, 72, 288, _?",
+    "options": [
+      { "key": "A", "value": "1440" },
+      { "key": "B", "value": "1326" },
+      { "key": "C", "value": "1456" },
+      { "key": "D", "value": "1235" }
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "How many words can be formed using all the letters of the word 'CODING'?",
+    "options": [
+      { "key": "A", "value": "360" },
+      { "key": "B", "value": "720" },
+      { "key": "C", "value": "540" },
+      { "key": "D", "value": "480" }
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "A729, G343, _?, S27, Y1",
+    "options": [
+      { "key": "A", "value": "L64" },
+      { "key": "B", "value": "N75" },
+      { "key": "C", "value": "Q100" },
+      { "key": "D", "value": "M125" }
+    ],
+    "answer": "D"
+  },
+  {
+    "question": "ABC, 6, EFG, 210, IJK, _?",
+    "options": [
+      { "key": "A", "value": "1000" },
+      { "key": "B", "value": "190" },
+      { "key": "C", "value": "990" },
+      { "key": "D", "value": "999" }
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "3, 5, 9, 15, 23, 33, 45, 59, _?",
+    "options": [
+      { "key": "A", "value": "60" },
+      { "key": "B", "value": "81" },
+      { "key": "C", "value": "72" },
+      { "key": "D", "value": "75" }
+    ],
+    "answer": "D"
+  }
+]

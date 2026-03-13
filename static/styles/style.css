@@ -1,0 +1,508 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg-dark: #070d19;
+    --bg-panel: rgba(20, 38, 63, 0.6);
+    --border-glass: rgba(77, 184, 255, 0.15);
+    --primary: #4db8ff;
+    --primary-hover: #1a9cff;
+    --text-main: #f0f6fc;
+    --text-muted: #8b949e;
+    --font: 'Outfit', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Background Glows */
+.bg-glow1 {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(77, 184, 255, 0.1) 0%, transparent 70%);
+    top: -100px;
+    right: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+.bg-glow2 {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(16, 102, 214, 0.15) 0%, transparent 70%);
+    bottom: -150px;
+    left: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* General Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    flex: 1;
+}
+
+.mt-4 { margin-top: 2rem; }
+.mt-5 { margin-top: 4rem; }
+.text-center { text-align: center; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: rgba(7, 13, 25, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-glass);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-main);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+.logo span {
+    color: var(--primary);
+}
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Base Glass Panel Component */
+.glass-panel {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-glass);
+    border-radius: 24px;
+    padding: 3rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-family: var(--font);
+}
+.btn-primary {
+    background: var(--primary);
+    color: #000;
+    box-shadow: 0 4px 15px rgba(77, 184, 255, 0.3);
+}
+.btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(77, 184, 255, 0.4);
+}
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+.btn-outline:hover {
+    background: rgba(77, 184, 255, 0.1);
+}
+.btn-lg {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+}
+.btn-sm {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.9rem;
+}
+
+/* Hero Section (Index) */
+.hero {
+    text-align: center;
+    margin-top: 4rem;
+}
+.hero h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 1.5rem;
+}
+.hero h1 span {
+    color: var(--primary);
+}
+.hero p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Features Component (Index) */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+.feature-card {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin: 1rem 0;
+}
+.feature-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+/* Traits Component (Index) */
+.traits-section {
+    padding-bottom: 3rem;
+}
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+.traits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+.trait-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 12px;
+    transition: background 0.3s;
+}
+.trait-box:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+.trait-box h3 {
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+}
+.trait-box p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.slide-up {
+    animation: slideUp 0.8s forwards;
+    opacity: 0;
+}
+.fade-in {
+    animation: fadeIn 1.2s forwards;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--border-glass);
+    margin-top: 5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ----------------------------------
+   LEGACY / QUIZ CSS SUPPORT (Updated aesthetic)
+------------------------------------- */
+
+.card-left, .card-right, .main {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-glass);
+    border-radius: 20px;
+    padding: 2rem;
+    backdrop-filter: blur(12px);
+}
+
+.container.quiz-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 3rem auto;
+}
+
+.card-left h1, .main h1 {
+    color: var(--text-main);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+.card-left ul {
+    list-style-type: none;
+}
+.card-left li {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    position: relative;
+    padding-left: 1.5rem;
+}
+.card-left li::before {
+    content: "•";
+    color: var(--primary);
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}
+
+.card-right table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.card-right td {
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: var(--text-muted);
+}
+.card-right tr:last-child td { border-bottom: none; }
+.card-right td:nth-child(1) {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.card-right td:nth-child(2) {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.main {
+    max-width: 800px;
+    margin: 0 auto 4rem auto;
+}
+
+.heading-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
+}
+.heading-row h3 {
+    width: 40px;
+    text-align: center;
+    color: var(--primary);
+    font-size: 1.1rem;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: background 0.2s;
+}
+.row:hover {
+    background: rgba(255,255,255,0.02);
+}
+.row .label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.row .label span {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: rgba(255,255,255,0.05);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+.row .label label {
+    font-size: 1.05rem;
+}
+.row .radio {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0;
+}
+/* Custom vibrant radio buttons */
+input[type="radio"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 40px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    outline: none;
+    cursor: pointer;
+    position: relative;
+}
+input[type="radio"]::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: all 0.2s ease;
+}
+input[type="radio"]:hover::before {
+    border-color: var(--primary);
+}
+input[type="radio"]:checked::before {
+    border-color: var(--primary);
+    background: var(--primary);
+    box-shadow: 0 0 10px rgba(77, 184, 255, 0.5);
+}
+
+.submit-btn-container {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+/* Dynamic Career Template Elements */
+.career-hero {
+    text-align: center;
+    margin: 3rem 0;
+}
+.career-hero h1 {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+.career-desc {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.career-card {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-glass);
+    padding: 2rem;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+}
+.career-card h3 {
+    margin-bottom: 1rem;
+    color: var(--text-main);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
+}
+.career-card ul {
+    list-style-type: none;
+}
+.career-card li {
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+    padding-left: 1.2rem;
+    position: relative;
+}
+.career-card li::before {
+    content: "✓";
+    color: var(--primary);
+    position: absolute;
+    left: 0;
+}
+.salary-card {
+    background: rgba(77, 184, 255, 0.05);
+    border: 1px dashed var(--primary);
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.salary-range {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 0.5rem;
+}
+.horizontal-center {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+/* Traits Result Bars */
+.trait-result {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+.trait-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+.trait-bar-bg {
+    background: rgba(255, 255, 255, 0.05);
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.trait-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1066d6, var(--primary));
+    border-radius: 6px;
+    transition: width 1s ease-out;
+}

@@ -1,0 +1,171 @@
+{
+  "psychologist": {
+    "EXT": 15,
+    "OPN": 25,
+    "CSN": 20,
+    "AGR": 25,
+    "EST": 15
+  },
+  "nutritionist": {
+    "EXT": 15,
+    "OPN": 20,
+    "CSN": 30,
+    "AGR": 20,
+    "EST": 15
+  },
+  "veterinarian": {
+    "EXT": 15,
+    "OPN": 20,
+    "CSN": 25,
+    "AGR": 25,
+    "EST": 15
+  },
+  "kindergarten teacher": {
+    "EXT": 25,
+    "OPN": 20,
+    "CSN": 20,
+    "AGR": 25,
+    "EST": 10
+  },
+  "social worker": {
+    "EXT": 20,
+    "OPN": 15,
+    "CSN": 20,
+    "AGR": 30,
+    "EST": 15
+  },
+  "pharmacist": {
+    "EXT": 10,
+    "OPN": 15,
+    "CSN": 40,
+    "AGR": 20,
+    "EST": 15
+  },
+  "accountant": {
+    "EXT": 10,
+    "OPN": 10,
+    "CSN": 45,
+    "AGR": 20,
+    "EST": 15
+  },
+  "graphic designer": {
+    "EXT": 15,
+    "OPN": 40,
+    "CSN": 20,
+    "AGR": 15,
+    "EST": 10
+  },
+  "marketing specialist": {
+    "EXT": 30,
+    "OPN": 25,
+    "CSN": 20,
+    "AGR": 15,
+    "EST": 10
+  },
+  "lawyer": {
+    "EXT": 20,
+    "OPN": 20,
+    "CSN": 30,
+    "AGR": 10,
+    "EST": 20
+  },
+  "surgeon": {
+    "EXT": 10,
+    "OPN": 15,
+    "CSN": 40,
+    "AGR": 10,
+    "EST": 25
+  },
+  "aviation": {
+    "EXT": 15,
+    "OPN": 20,
+    "CSN": 35,
+    "AGR": 10,
+    "EST": 20
+  },
+  "tourism": {
+    "EXT": 30,
+    "OPN": 25,
+    "CSN": 15,
+    "AGR": 20,
+    "EST": 10
+  }
+,
+  "philosophy": {
+    "EXT": 10,
+    "OPN": 35,
+    "CSN": 20,
+    "AGR": 15,
+    "EST": 20
+  },
+  "artist": {
+    "EXT": 15,
+    "OPN": 40,
+    "CSN": 15,
+    "AGR": 10,
+    "EST": 20
+  },
+  "surveyor": {
+    "EXT": 15,
+    "OPN": 15,
+    "CSN": 35,
+    "AGR": 15,
+    "EST": 20
+  },
+  "financial analyst": {
+    "EXT": 15,
+    "OPN": 20,
+    "CSN": 35,
+    "AGR": 10,
+    "EST": 20
+  },
+  "it": {
+    "EXT": 15,
+    "OPN": 25,
+    "CSN": 30,
+    "AGR": 10,
+    "EST": 20
+  },
+  "management consultant": {
+    "EXT": 30,
+    "OPN": 20,
+    "CSN": 25,
+    "AGR": 10,
+    "EST": 15
+  },
+  "writer": {
+    "EXT": 10,
+    "OPN": 35,
+    "CSN": 25,
+    "AGR": 10,
+    "EST": 20
+  },
+  "event manager": {
+    "EXT": 35,
+    "OPN": 20,
+    "CSN": 25,
+    "AGR": 10,
+    "EST": 10
+  },
+  "teacher": {
+    "EXT": 20,
+    "OPN": 20,
+    "CSN": 30,
+    "AGR": 20,
+    "EST": 10
+  },
+  "nursing": {
+    "EXT": 15,
+    "OPN": 15,
+    "CSN": 30,
+    "AGR": 30,
+    "EST": 10
+  },
+  "yoga": {
+    "EXT": 15,
+    "OPN": 25,
+    "CSN": 25,
+    "AGR": 25,
+    "EST": 10
+  }
+}
