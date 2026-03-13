@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}Skill Gap Analyzer | CraftYourPath{% endblock %}
+
+{% block content %}
+<div class="glass-panel text-center fade-in" style="max-width: 700px; margin: 3rem auto;">
+    <h1 style="color: var(--primary); margin-bottom: 2rem;">Personality-Based Skill Gap Analyzer</h1>
+
+    <div style="text-align: left;">
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Select Career</label>
+        <select id="career" style="width: 100%; padding: 12px; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+            {% for career in careers %}
+            <option value="{{ career }}">{{ career.title() }}</option>
+            {% endfor %}
+        </select>
+
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Extraversion (EXT %)</label>
+        <input type="number" id="EXT" min="0" max="100" style="width: 100%; padding: 12px; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Openness (OPN %)</label>
+        <input type="number" id="OPN" min="0" max="100" style="width: 100%; padding: 12px; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Conscientiousness (CSN %)</label>
+        <input type="number" id="CSN" min="0" max="100" style="width: 100%; padding: 12px; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Agreeableness (AGR %)</label>
+        <input type="number" id="AGR" min="0" max="100" style="width: 100%; padding: 12px; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+
+        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-weight: 600;">Emotional Stability (EST %)</label>
+        <input type="number" id="EST" min="0" max="100" style="width: 100%; padding: 12px; margin-bottom: 2rem; background: rgba(0,0,0,0.3); border: 1px solid var(--border-glass); color: white; border-radius: 8px; font-family: var(--font); outline: none;">
+
+        <button class="btn btn-primary" style="width: 100%;" onclick="analyzeSkills()">Analyze Skill Gap</button>
+    </div>
+
+    <div id="result" style="display:none; margin-top: 2rem; text-align: left; padding: 2rem; background: rgba(77, 184, 255, 0.05); border: 1px dashed var(--primary); border-radius: 12px;"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function analyzeSkills() {
+    const data = {
+        career: document.getElementById("career").value,
+        personality: {
+            EXT: parseInt(document.getElementById("EXT").value) || 0,
+            OPN: parseInt(document.getElementById("OPN").value) || 0,
+            CSN: parseInt(document.getElementById("CSN").value) || 0,
+            AGR: parseInt(document.getElementById("AGR").value) || 0,
+            EST: parseInt(document.getElementById("EST").value) || 0
+        }
+    };
+
+    fetch('/analyze_skills', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(result => {
+        let html = `<h3 style="color:var(--primary); margin-bottom: 1rem;">Analysis for ${result.career}</h3>`;
+
+        if (Object.keys(result.personality_gaps).length === 0) {
+            html += `<p style="font-size: 1.1rem;">🎉 Your personality profile strongly matches this career!</p>`;
+        } else {
+            html += `<p style="color:var(--text-muted); font-weight: 600; margin-top: 1rem;">Personality Gaps:</p><ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: #ffeb3b;">`;
+            for (const trait in result.personality_gaps) {
+                html += `<li>${trait}</li>`;
+            }
+            html += `</ul>`;
+
+            html += `<p style="color:var(--text-muted); font-weight: 600; margin-top: 1rem;">Recommended Skills to Develop:</p><ul style="padding-left: 1.5rem; color: #4db8ff;">`;
+            result.recommended_skills.forEach(skill => {
+                html += `<li>${skill}</li>`;
+            });
+            html += `</ul>`;
+        }
+        
+        // Add "Explore Career" button pointing to Chatbot or specific career details route
+        let careerSlug = result.career.replace(/\s+/g, '-').toLowerCase();
+        html += `<div style="margin-top:2rem; text-align:center;">
+                    <a href="/career/${careerSlug}" class="btn btn-outline" style="margin-right: 1rem;">View Details</a>
+                    <a href="/chatbot" class="btn btn-primary">Ask Chatbot</a>
+                 </div>`;
+
+        document.getElementById("result").innerHTML = html;
+        document.getElementById("result").style.display = "block";
+    });
+}
+</script>
+{% endblock %}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CraftYourPath{% endblock %}</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style.css') }}">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div class="bg-glow1"></div>
+    <div class="bg-glow2"></div>
+
+    <nav class="navbar">
+        <div class="logo"><a href="/">Craft<span>Your</span>Path</a></div>
+        <div class="nav-links">
+            <a href="/quiz">Personality Test</a>
+            <a href="/skillgap">Skill Analyzer</a>
+            <a href="/chatbot">Chatbot</a>
+            <a href="/iq">Aptitude</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 CraftYourPath. Empowering careers with AI intelligence.</p>
+    </footer>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>
