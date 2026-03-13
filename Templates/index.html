@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}CraftYourPath | Build the right future{% endblock %}
+
+{% block content %}
+<section class="hero glass-panel fade-in">
+    <h1>Craft<span>Your</span>Path</h1>
+    <p>
+        A career intelligence platform that combines personality clustering with
+        skill gap analysis to help students discover their
+        strengths and build the right future.
+    </p>
+    <div class="mt-4">
+        <a href="/quiz" class="btn btn-primary btn-lg">Start Your Journey</a>
+    </div>
+</section>
+
+<section class="features mt-5">
+    <div class="feature-card slide-up" style="animation-delay: 0.1s;">
+        <div class="feature-icon"><i class="icon-brain"></i></div>
+        <div class="feature-text">
+            <h3>Personality Prediction</h3>
+            <p>Advanced GMM clustering analyzes Big Five traits to identify your core behavioral strengths.</p>
+        </div>
+        <a href="/quiz" class="btn btn-outline">Take Test →</a>
+    </div>
+
+    <div class="feature-card slide-up" style="animation-delay: 0.2s;">
+        <div class="feature-icon"><i class="icon-chart"></i></div>
+        <div class="feature-text">
+            <h3>Skill Gap Analyzer</h3>
+            <p>Compare your current skill set with career requirements and receive improvement guidance.</p>
+        </div>
+        <a href="/skillgap" class="btn btn-outline">Analyze →</a>
+    </div>
+
+    <div class="feature-card slide-up" style="animation-delay: 0.3s;">
+        <div class="feature-icon"><i class="icon-chat"></i></div>
+        <div class="feature-text">
+            <h3>Career Chatbot</h3>
+            <p>Discover key details, education, and salary requirements for your chosen career.</p>
+        </div>
+        <a href="/chatbot" class="btn btn-outline">Chat →</a>
+    </div>
+
+    <div class="feature-card slide-up" style="animation-delay: 0.4s;">
+        <div class="feature-icon"><i class="icon-puzzle"></i></div>
+        <div class="feature-text">
+            <h3>Aptitude Assessment</h3>
+            <p>Practice quantitative, logical, and reasoning problems to strengthen your aptitude skills.</p>
+        </div>
+        <a href="/iq" class="btn btn-outline">Start Test →</a>
+    </div>
+
+    <div class="feature-card slide-up" style="animation-delay: 0.2s;">
+        <div class="feature-icon"><i class="icon-chart"></i></div>
+        <div class="feature-text">
+            <h3>Technical Career Skill Mapper</h3>
+            <p>Designed especially for students exploring engineering careers, this tool maps technical skills to relevant industry roles and explains their responsibilities</p>
+        </div>
+        <a href="/cs_skills" class="btn btn-outline">Begin →</a>
+    </div>
+
+    
+</section>
+
+<section class="traits-section mt-5 glass-panel fade-in">
+    <h2 class="section-title text-center">Explore Big Five Personality Traits</h2>
+    
+    <div class="traits-grid mt-4">
+        <div class="trait-box">
+            <h3>Openness</h3>
+            <p>Creativity, imagination, curiosity, and willingness to explore new ideas and experiences.</p>
+            <a href="/open" class="btn btn-sm btn-outline">Explore →</a>
+        </div>
+        <div class="trait-box">
+            <h3>Conscientiousness</h3>
+            <p>Discipline, organization, goal-orientation, and responsibility in structured environments.</p>
+            <a href="/conscientioussness" class="btn btn-sm btn-outline">Explore →</a>
+        </div>
+        <div class="trait-box">
+            <h3>Extraversion</h3>
+            <p>Energy, sociability, assertiveness, and enthusiasm in social and leadership settings.</p>
+            <a href="/extraversion" class="btn btn-sm btn-outline">Explore →</a>
+        </div>
+        <div class="trait-box">
+            <h3>Agreeableness</h3>
+            <p>Empathy, cooperation, compassion, and emotional warmth toward others.</p>
+            <a href="/agreeable" class="btn btn-sm btn-outline">Explore →</a>
+        </div>
+        <div class="trait-box">
+            <h3>Neuroticism</h3>
+            <p>Emotional sensitivity, stress response, and mood regulation patterns.</p>
+            <a href="/neuroticism" class="btn btn-sm btn-outline">Explore →</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

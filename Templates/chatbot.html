@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+
+{% block title %}Career Chatbot | CraftYourPath{% endblock %}
+
+{% block head %}
+<style>
+    .chat-container {
+        height: 70vh;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        overflow: hidden;
+    }
+    .chat-header {
+        background: rgba(0, 0, 0, 0.2);
+        padding: 1.5rem;
+        text-align: center;
+        border-bottom: 1px solid var(--border-glass);
+        font-weight: 700;
+        font-size: 1.3rem;
+        color: var(--primary);
+    }
+    #chatbox {
+        flex: 1;
+        padding: 2rem;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .message {
+        display: flex;
+    }
+    .user-message {
+        justify-content: flex-end;
+    }
+    .bot-message {
+        justify-content: flex-start;
+    }
+    .message-content {
+        max-width: 75%;
+        padding: 1rem 1.5rem;
+        border-radius: 18px;
+        line-height: 1.5;
+        font-size: 1rem;
+    }
+    .user-message .message-content {
+        background: var(--primary);
+        color: #000;
+        border-bottom-right-radius: 4px;
+    }
+    .bot-message .message-content {
+        background: rgba(255,255,255,0.08);
+        color: var(--text-main);
+        border: 1px solid var(--border-glass);
+        border-bottom-left-radius: 4px;
+    }
+    .input-area {
+        display: flex;
+        padding: 1.5rem;
+        background: rgba(0, 0, 0, 0.2);
+        border-top: 1px solid var(--border-glass);
+        gap: 1rem;
+    }
+    #userInput {
+        flex: 1;
+        padding: 1rem 1.5rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white;
+        border-radius: 30px;
+        font-family: var(--font);
+        outline: none;
+        transition: border 0.3s;
+    }
+    #userInput:focus {
+        border-color: var(--primary);
+    }
+    /* Scrollbar */
+    #chatbox::-webkit-scrollbar { width: 6px; }
+    #chatbox::-webkit-scrollbar-thumb { background: var(--border-glass); border-radius: 3px; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="glass-panel chat-container fade-in" style="max-width: 900px; margin: 3rem auto;">
+    <div class="chat-header">Career Guidance Assistant</div>
+
+    <div id="chatbox">
+        <div class="message bot-message slide-up">
+            <div class="message-content">
+                👋 Hello! I'm your AI career assistant.<br>
+                Type a career name (e.g., <strong>nutritionist</strong>, <strong>lawyer</strong>, <strong>graphic designer</strong>) to begin exploring details like skills, education, or salary range.
+            </div>
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Ask about a career...">
+        <button class="btn btn-primary" onclick="sendMessage()">Send</button>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const chatbox = document.getElementById("chatbox");
+    const input = document.getElementById("userInput");
+    const sendBtn = document.querySelector(".input-area button");
+
+    function scrollToBottom() {
+        chatbox.scrollTop = chatbox.scrollHeight;
+    }
+
+    async function sendMessage() {
+        const text = input.value.trim();
+        if (!text) return;
+
+        chatbox.innerHTML += `
+            <div class="message user-message slide-up" style="animation-duration: 0.3s;">
+                <div class="message-content">${text}</div>
+            </div>
+        `;
+        scrollToBottom();
+        input.value = "";
+        
+        input.disabled = true;
+        sendBtn.disabled = true;
+
+        try {
+            const res = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ user_input: text })
+            });
+
+            const data = await res.json();
+
+            chatbox.innerHTML += `
+                <div class="message bot-message slide-up" style="animation-duration: 0.4s;">
+                    <div class="message-content">${data.message}</div>
+                </div>
+            `;
+            scrollToBottom();
+
+            if (data.end_conversation) {
+                setTimeout(resetChatUI, 1500);
+            } else {
+                input.disabled = false;
+                sendBtn.disabled = false;
+                input.focus();
+            }
+        } catch (e) {
+            console.error("Error communicating with chat API", e);
+            input.disabled = false;
+            sendBtn.disabled = false;
+        }
+    }
+
+    function resetChatUI() {
+        chatbox.innerHTML += `
+            <div class="message bot-message slide-up">
+                <div class="message-content">
+                    🔄 Conversation ended. You can start a new one by typing another career name.
+                </div>
+            </div>
+        `;
+        input.disabled = false;
+        sendBtn.disabled = false;
+        input.focus();
+        scrollToBottom();
+    }
+
+    input.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") {
+            sendMessage();
+        }
+    });
+</script>
+{% endblock %}
