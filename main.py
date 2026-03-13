@@ -35,7 +35,7 @@ labels = ["EXT", "OPN", "AGR", "CSN", "EST"]
 
 @app.route('/')
 def home():
-    return render_template('index.html')
+    return "CraftYourPath backend is running!"
 @app.route('/quiz')
 def quiz():
     return render_template('Quiz.html')
